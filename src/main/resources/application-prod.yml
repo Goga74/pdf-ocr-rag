@@ -1,0 +1,76 @@
+# Production Configuration
+
+server:
+  port: 8080
+  compression:
+    enabled: true
+
+spring:
+  application:
+    name: pdf-ocr-rag-service-prod
+  
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 100MB
+      max-request-size: 100MB
+  
+  datasource:
+    url: jdbc:h2:file:/data/prod/pdfocr
+    driver-class-name: org.h2.Driver
+    username: ${DB_USERNAME:sa}
+    password: ${DB_PASSWORD:}
+  
+  jpa:
+    hibernate:
+      ddl-auto: update  # Only update schema, don't drop
+    show-sql: false
+  
+  h2:
+    console:
+      enabled: false  # Disable in production
+
+# PaddleOCR Configuration
+paddleocr:
+  api:
+    url: ${PADDLEOCR_URL:http://paddleocr:8866/predict/ocr_system}
+    timeout: 600000  # 10 minutes for large documents
+
+# Ollama Configuration
+ollama:
+  api:
+    base-url: ${OLLAMA_URL:http://ollama:11434}
+    model: ${OLLAMA_MODEL:llama3.1:8b}
+    embedding-model: ${OLLAMA_EMBEDDING_MODEL:nomic-embed-text}
+    timeout: 300000  # 5 minutes
+
+# RAG Configuration
+rag:
+  chunk:
+    size: 500
+    overlap: 50
+  retrieval:
+    top-k: 5
+
+# Vector Store
+vectorstore:
+  type: ${VECTOR_STORE_TYPE:chromadb}
+  chromadb:
+    url: ${CHROMADB_URL:http://chromadb:8000}
+    collection: court_documents
+
+# Upload directory
+upload:
+  directory: ${UPLOAD_DIR:/data/uploads}
+  temp-directory: ${TEMP_DIR:/data/temp}
+
+# Logging
+logging:
+  level:
+    com.courtrecords.pdfocr: INFO
+    org.springframework.web: WARN
+    org.hibernate.SQL: WARN
+  file:
+    name: /var/log/pdf-ocr-rag/application.log
+    max-size: 100MB
+    max-history: 30

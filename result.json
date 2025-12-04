@@ -1,0 +1,37 @@
+﻿{
+    "answer":  "Based on Document 4, which appears to be a breakdown of costs associated with the case MDJS 1200, the following amounts are listed as fines and fees:\n\n1. $20.00 (JCPS)\n2. $21.25 (JCPS)\n3. $8.00 (Judicial Computer Project)\n4. $125.00 (PA Transportation Trust Fund)\n5. $25.00 (Title 75, Motor Vehicle (Motor License Fund))\n6. $0.69 (Postage)\n\nNote that the costs listed in Document 4 appear to be related to the processing and maintenance of court records, rather than fines or penalties imposed on the defendant.",
+    "sources":  [
+                    {
+                        "filename":  "MJ-05302-TR-0003105-2025.pdf",
+                        "page":  1,
+                        "content":  "er, Zachary W:\nDefendant\nGarcia, Joseph Anthony\nCHARGES\n# Charge\nGrade\nDescription\nOffense_Dt\nDisposition\n1\n75 $ 3111 SS A\nS\nObedience to Traffic-Control Devices\n07/03/2025\nGuilty Plea\nDISPOSITION\nSEN...",
+                        "relevanceScore":  0.5820226508024844
+                    },
+                    {
+                        "filename":  "MJ-05302-TR-0003105-2025.pdf",
+                        "page":  2,
+                        "content":  "do not comply with the provisions of the Criminal History Record Information Act (18 Pa.C.S. Section 9101 et seq:)\nmay be subject to civil liability as set forth in 18 Pa.C.S. Section 9183_",
+                        "relevanceScore":  0.5026694218626003
+                    },
+                    {
+                        "filename":  "MJ-05302-TR-0003105-2025.pdf",
+                        "page":  1,
+                        "content":  "Pennsylvania State Police. Employers who do not comply with the provisions of the Criminal History Record Information Act (18 Pa.C.S. Section 9101 et seq:)\nmay be subject to civil liability as set for...",
+                        "relevanceScore":  0.5000345258921085
+                    },
+                    {
+                        "filename":  "MJ-05302-TR-0003105-2025.pdf",
+                        "page":  2,
+                        "content":  "ices (Act 45 of 1985)\nS20.00\nSo.00\nSO.00\n(S20.00)\nS0.0O\nJCPS\nS21.25\nS0.00\nS0.00\n(S21.25)\nS0.00\nJudicial Computer Project\nS8.00\nS0.00\nS0.00\n(S8.00)\nS0.00\nPA Transportation Trust Fund\nS125.00\nSO.00\nSO.0...",
+                        "relevanceScore":  0.49988120118610285
+                    },
+                    {
+                        "filename":  "MJ-05302-TR-0003105-2025.pdf",
+                        "page":  1,
+                        "content":  "Case Status:\nClosed\nSTATUS INFORMATION\nCase_ Status\nStatus Date\nProcessing Status\nClosed\n07/15/2025\nCompleted\n07/15/2025\nCase Balance Due\n07/14/2025\nCase Disposed/Penalty Imposed\n07/14/2025\nAwaiting S...",
+                        "relevanceScore":  0.49094680837848015
+                    }
+                ],
+    "model":  "ollama/com.courtrecords.pdfocr.service.OllamaService@3c4e23be",
+    "processingTimeMs":  13216
+}

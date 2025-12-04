@@ -1,0 +1,73 @@
+# Development Configuration
+
+server:
+  port: 8080
+
+spring:
+  application:
+    name: pdf-ocr-rag-service-dev
+  
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 50MB
+      max-request-size: 50MB
+  
+  datasource:
+    url: jdbc:h2:file:./data/dev/pdfocr
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  
+  jpa:
+    hibernate:
+      ddl-auto: create-drop  # Recreate schema on restart
+    show-sql: true
+  
+  h2:
+    console:
+      enabled: true
+
+# PaddleOCR Configuration
+paddleocr:
+  api:
+    url: http://localhost:8866/predict/ocr_system
+    timeout: 300000
+
+# Ollama Configuration
+ollama:
+  api:
+    base-url: http://localhost:11434
+    model: llama3.1:8b
+    embedding-model: nomic-embed-text
+    timeout: 120000
+
+# RAG Configuration
+rag:
+  chunk:
+    size: 300  # Smaller chunks for dev/testing
+    overlap: 30
+  retrieval:
+    top-k: 3
+
+# Vector Store
+vectorstore:
+  type: in-memory
+
+# Upload directory
+#upload:
+#  directory: ./uploads/dev
+#  temp-directory: ./temp/dev
+# Upload directory
+upload:
+  directory: C:/Users/igor.zamiatin/pdf-ocr-rag/uploads/dev
+  temp-directory: C:/Users/igor.zamiatin/pdf-ocr-rag/temp/dev
+
+# Logging
+logging:
+  level:
+    com.courtrecords.pdfocr: DEBUG
+    org.springframework.web: INFO
+    org.hibernate.SQL: DEBUG
+  file:
+    name: ./logs/dev/pdf-ocr-rag.log
