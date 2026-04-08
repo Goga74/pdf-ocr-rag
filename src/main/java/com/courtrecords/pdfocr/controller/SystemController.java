@@ -1,7 +1,7 @@
 package com.courtrecords.pdfocr.controller;
 
 import com.courtrecords.pdfocr.service.OllamaService;
-import com.courtrecords.pdfocr.service.PaddleOcrService;
+import com.courtrecords.pdfocr.service.OcrEngine;
 import com.courtrecords.pdfocr.service.VectorStoreService;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -22,7 +22,7 @@ import java.util.Map;
 public class SystemController {
 
     @Autowired
-    private PaddleOcrService paddleOcrService;
+    private OcrEngine ocrEngine;
 
     @Autowired
     private OllamaService ollamaService;
@@ -38,11 +38,12 @@ public class SystemController {
     public ResponseEntity<?> healthCheck() {
         Map<String, Object> health = new HashMap<>();
         
-        // Check PaddleOCR
-        boolean paddleOcrAvailable = paddleOcrService.isAvailable();
-        health.put("paddleOcr", Map.of(
-                "status", paddleOcrAvailable ? "UP" : "DOWN",
-                "available", paddleOcrAvailable
+        // Check OCR engine
+        boolean ocrAvailable = ocrEngine.isHealthy();
+        health.put("ocr", Map.of(
+                "engine", ocrEngine.getEngineName(),
+                "status", ocrAvailable ? "UP" : "DOWN",
+                "available", ocrAvailable
         ));
 
         // Check Ollama
@@ -59,7 +60,7 @@ public class SystemController {
         ));
 
         // Overall status
-        boolean allHealthy = paddleOcrAvailable && ollamaAvailable;
+        boolean allHealthy = ocrAvailable && ollamaAvailable;
         health.put("status", allHealthy ? "UP" : "DEGRADED");
         health.put("timestamp", System.currentTimeMillis());
 

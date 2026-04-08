@@ -28,11 +28,11 @@ spring:
     console:
       enabled: true
 
-# PaddleOCR Configuration
-paddleocr:
-  api:
-    url: http://localhost:8866/predict/ocr_system
-    timeout: 300000
+# OCR Configuration
+ocr:
+  engine: easyocr
+  url: http://localhost:8866/predict/ocr_system
+  timeout-seconds: 120
 
 # Ollama Configuration
 ollama:

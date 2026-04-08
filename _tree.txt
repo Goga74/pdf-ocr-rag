@@ -1,0 +1,157 @@
+Folder PATH listing for volume Windows
+Volume serial number is 3AB6-455A
+C:.
+|   .gitattributes
+|   .gitignore
+|   BEST_PRACTICES_RUS.md
+|   client_example.py
+|   docker-compose.yml
+|   Dockerfile
+|   mon.ps1
+|   ocr_server.py
+|   paddleocr_server.py
+|   pom.xml
+|   PROJECT_SUMMARY_RUS.md
+|   README.md
+|   README_RUS.md
+|   requirements.txt
+|   result.json
+|   setup.sh
+|   temp_status.json
+|   test-api.sh
+|   _tree.txt
+|   
++---.idea
+|       .gitignore
+|       compiler.xml
+|       encodings.xml
+|       jarRepositories.xml
+|       misc.xml
+|       vcs.xml
+|       workspace.xml
+|       
++---data
+|       pdfocr.mv.db
+|       pdfocr.trace.db
+|       
++---logs
+|       pdf-ocr-rag.log
+|       
++---src
+|   \---main
+|       +---java
+|       |   \---com
+|       |       \---courtrecords
+|       |           \---pdfocr
+|       |               |   PdfOcrRagApplication.java
+|       |               |   
+|       |               +---controller
+|       |               |       DocumentController.java
+|       |               |       SystemController.java
+|       |               |       
+|       |               +---model
+|       |               |       Document.java
+|       |               |       DocumentChunk.java
+|       |               |       DTOs.java
+|       |               |       
+|       |               +---repository
+|       |               |       DocumentChunkRepository.java
+|       |               |       DocumentRepository.java
+|       |               |       
+|       |               \---service
+|       |                       DocumentService.java
+|       |                       OllamaService.java
+|       |                       PaddleOcrService.java
+|       |                       PdfProcessingService.java
+|       |                       TextChunkingService.java
+|       |                       VectorStoreService.java
+|       |                       
+|       \---resources
+|               application-dev.yml
+|               application-prod.yml
+|               application.yml
+|               
++---target
+|   |   pdf-ocr-rag-1.0.0-SNAPSHOT.jar
+|   |   pdf-ocr-rag-1.0.0-SNAPSHOT.jar.original
+|   |   
+|   +---classes
+|   |   |   application-dev.yml
+|   |   |   application-prod.yml
+|   |   |   application.yml
+|   |   |   
+|   |   \---com
+|   |       \---courtrecords
+|   |           \---pdfocr
+|   |               |   PdfOcrRagApplication.class
+|   |               |   
+|   |               +---controller
+|   |               |       DocumentController.class
+|   |               |       SystemController.class
+|   |               |       
+|   |               +---model
+|   |               |       Document$DocumentBuilder.class
+|   |               |       Document$ProcessingStatus.class
+|   |               |       Document.class
+|   |               |       DocumentChunk$DocumentChunkBuilder.class
+|   |               |       DocumentChunk.class
+|   |               |       DTOs$EmbeddingRequest$EmbeddingRequestBuilder.class
+|   |               |       DTOs$EmbeddingRequest.class
+|   |               |       DTOs$EmbeddingResponse$EmbeddingResponseBuilder.class
+|   |               |       DTOs$EmbeddingResponse.class
+|   |               |       DTOs$OcrPageResult$OcrPageResultBuilder.class
+|   |               |       DTOs$OcrPageResult.class
+|   |               |       DTOs$OllamaGenerateRequest$OllamaGenerateRequestBuilder.class
+|   |               |       DTOs$OllamaGenerateRequest.class
+|   |               |       DTOs$OllamaGenerateResponse$OllamaGenerateResponseBuilder.class
+|   |               |       DTOs$OllamaGenerateResponse.class
+|   |               |       DTOs$OllamaOptions$OllamaOptionsBuilder.class
+|   |               |       DTOs$OllamaOptions.class
+|   |               |       DTOs$ProcessingStatusResponse$ProcessingStatusResponseBuilder.class
+|   |               |       DTOs$ProcessingStatusResponse.class
+|   |               |       DTOs$QueryRequest$QueryRequestBuilder.class
+|   |               |       DTOs$QueryRequest.class
+|   |               |       DTOs$QueryResponse$QueryResponseBuilder.class
+|   |               |       DTOs$QueryResponse.class
+|   |               |       DTOs$SourceReference$SourceReferenceBuilder.class
+|   |               |       DTOs$SourceReference.class
+|   |               |       DTOs$UploadResponse$UploadResponseBuilder.class
+|   |               |       DTOs$UploadResponse.class
+|   |               |       DTOs.class
+|   |               |       
+|   |               +---repository
+|   |               |       DocumentChunkRepository.class
+|   |               |       DocumentRepository.class
+|   |               |       
+|   |               \---service
+|   |                       DocumentService.class
+|   |                       OllamaService.class
+|   |                       PaddleOcrService.class
+|   |                       PdfProcessingService.class
+|   |                       TextChunkingService$TextChunk.class
+|   |                       TextChunkingService.class
+|   |                       VectorStoreService$SearchResult.class
+|   |                       VectorStoreService$VectorEntry.class
+|   |                       VectorStoreService.class
+|   |                       
+|   +---generated-sources
+|   |   \---annotations
+|   +---maven-archiver
+|   |       pom.properties
+|   |       
+|   \---maven-status
+|       \---maven-compiler-plugin
+|           \---compile
+|               \---default-compile
+|                       createdFiles.lst
+|                       inputFiles.lst
+|                       
++---temp
+|   \---dev
+\---uploads
+    |   57b0ea58-14cc-4f33-88e9-e66e59526afc.pdf
+    |   644b7de7-825d-48dc-9b79-497135eca627.pdf
+    |   b4b141cd-c7ca-4602-8687-7bcf6d8e41d9.pdf
+    |   c33e83cc-5d4f-47aa-843e-e66b10c68381.pdf
+    |   
+    \---dev

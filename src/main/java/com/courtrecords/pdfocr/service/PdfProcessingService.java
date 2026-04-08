@@ -5,7 +5,6 @@ import lombok.extern.slf4j.Slf4j;
 import org.apache.pdfbox.pdmodel.PDDocument;
 import org.apache.pdfbox.rendering.ImageType;
 import org.apache.pdfbox.rendering.PDFRenderer;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
@@ -17,14 +16,17 @@ import java.util.List;
 
 /**
  * Service for processing PDF files
- * Converts PDF pages to images and extracts text using PaddleOCR
+ * Converts PDF pages to images and extracts text using a pluggable OCR engine
  */
 @Service
 @Slf4j
 public class PdfProcessingService {
 
-    @Autowired
-    private PaddleOcrService paddleOcrService;
+    private final OcrEngine ocrEngine;
+
+    public PdfProcessingService(OcrEngine ocrEngine) {
+        this.ocrEngine = ocrEngine;
+    }
 
     @Value("${upload.temp-directory}")
     private String tempDirectory;
@@ -84,7 +86,7 @@ public class PdfProcessingService {
         BufferedImage image = pdfRenderer.renderImageWithDPI(pageIndex, DPI, ImageType.RGB);
         
         // Perform OCR on the image
-        String extractedText = paddleOcrService.performOcr(image);
+        String extractedText = ocrEngine.performOcr(image);
         
         long processingTime = System.currentTimeMillis() - startTime;
         

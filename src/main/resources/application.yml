@@ -32,11 +32,11 @@ spring:
       enabled: true
       path: /h2-console
 
-# PaddleOCR Configuration
-paddleocr:
-  api:
-    url: http://localhost:8866/predict/ocr_system
-    timeout: 300000  # 5 minutes for large PDFs
+# OCR Configuration
+ocr:
+  engine: easyocr  # easyocr | surya (surya not yet implemented)
+  url: http://localhost:8866/predict/ocr_system
+  timeout-seconds: 120
 
 # Ollama Configuration
 ollama:

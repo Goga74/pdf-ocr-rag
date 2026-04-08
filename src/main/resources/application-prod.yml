@@ -30,11 +30,11 @@ spring:
     console:
       enabled: false  # Disable in production
 
-# PaddleOCR Configuration
-paddleocr:
-  api:
-    url: ${PADDLEOCR_URL:http://paddleocr:8866/predict/ocr_system}
-    timeout: 600000  # 10 minutes for large documents
+# OCR Configuration
+ocr:
+  engine: ${OCR_ENGINE:easyocr}
+  url: ${OCR_URL:http://paddleocr:8866/predict/ocr_system}
+  timeout-seconds: ${OCR_TIMEOUT_SECONDS:600}
 
 # Ollama Configuration
 ollama:
