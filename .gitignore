@@ -1,6 +1,7 @@
 # Maven
 target/
 venv/
+archive/
 pom.xml.tag
 pom.xml.releaseBackup
 pom.xml.versionsBackup
@@ -74,3 +75,9 @@ Thumbs.db
 *.zip
 *.tar.gz
 *.rar
+
+# Python venv
+.venv/
+
+# Claude Code project-scoped config
+.claude/
