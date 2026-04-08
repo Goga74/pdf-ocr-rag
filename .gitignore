@@ -52,6 +52,7 @@ logs/
 uploads/
 temp/
 data/
+baseline/
 *.db
 *.h2.db
 
@@ -81,3 +82,6 @@ Thumbs.db
 
 # Claude Code project-scoped config
 .claude/
+
+# Test data (local only, not tracked)
+test-data/
