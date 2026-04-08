@@ -1,0 +1,198 @@
+{
+  "basic_metrics": {
+    "chars_easyocr": 10158,
+    "chars_pdfbox": 10188,
+    "words_easyocr": 1488,
+    "words_pdfbox": 1525,
+    "unique_words_easyocr": 393,
+    "unique_words_pdfbox": 381,
+    "lines_easyocr": 496,
+    "lines_pdfbox": 226
+  },
+  "vocabulary_overlap": {
+    "common_words_count": 355,
+    "only_in_easyocr": 38,
+    "only_in_pdfbox": 26,
+    "jaccard_similarity": 0.8473
+  },
+  "content_differences": {
+    "top20_only_in_easyocr": [
+      {
+        "word": "s000",
+        "freq": 20
+      },
+      {
+        "word": "so00",
+        "freq": 15
+      },
+      {
+        "word": "12ooam",
+        "freq": 9
+      },
+      {
+        "word": "ss",
+        "freq": 6
+      },
+      {
+        "word": "s1000",
+        "freq": 6
+      },
+      {
+        "word": "s17900",
+        "freq": 4
+      },
+      {
+        "word": "phonenumbers",
+        "freq": 3
+      },
+      {
+        "word": "sequencenumber",
+        "freq": 3
+      },
+      {
+        "word": "s800",
+        "freq": 2
+      },
+      {
+        "word": "s2500",
+        "freq": 2
+      },
+      {
+        "word": "supremecourt",
+        "freq": 2
+      },
+      {
+        "word": "caselocal",
+        "freq": 2
+      },
+      {
+        "word": "s500",
+        "freq": 2
+      },
+      {
+        "word": "sentenceldiversion",
+        "freq": 2
+      },
+      {
+        "word": "sequenceldescription",
+        "freq": 2
+      },
+      {
+        "word": "sentencingipenalties",
+        "freq": 2
+      },
+      {
+        "word": "qffensedisposition",
+        "freq": 2
+      },
+      {
+        "word": "s400",
+        "freq": 2
+      },
+      {
+        "word": "s1700",
+        "freq": 2
+      },
+      {
+        "word": "s9000",
+        "freq": 2
+      }
+    ],
+    "top20_only_in_pdfbox": [
+      {
+        "word": "000",
+        "freq": 35
+      },
+      {
+        "word": "1200am",
+        "freq": 9
+      },
+      {
+        "word": "§§",
+        "freq": 6
+      },
+      {
+        "word": "§",
+        "freq": 6
+      },
+      {
+        "word": "1000",
+        "freq": 6
+      },
+      {
+        "word": "numbers",
+        "freq": 4
+      },
+      {
+        "word": "17900",
+        "freq": 4
+      },
+      {
+        "word": "sequence",
+        "freq": 3
+      },
+      {
+        "word": "offense",
+        "freq": 3
+      },
+      {
+        "word": "800",
+        "freq": 2
+      },
+      {
+        "word": "sentencingpenalties",
+        "freq": 2
+      },
+      {
+        "word": "2500",
+        "freq": 2
+      },
+      {
+        "word": "400",
+        "freq": 2
+      },
+      {
+        "word": "1700",
+        "freq": 2
+      },
+      {
+        "word": "sentencediversion",
+        "freq": 2
+      },
+      {
+        "word": "500",
+        "freq": 2
+      },
+      {
+        "word": "9000",
+        "freq": 2
+      },
+      {
+        "word": "sequencedescription",
+        "freq": 2
+      },
+      {
+        "word": "local",
+        "freq": 2
+      },
+      {
+        "word": "officer",
+        "freq": 1
+      }
+    ]
+  },
+  "numeric_artifacts": {
+    "digit_sequences_easyocr": 115,
+    "digit_sequences_pdfbox": 115,
+    "digit_sequences_match": true,
+    "dollar_amounts_easyocr": 0,
+    "dollar_amounts_pdfbox": 57,
+    "dollar_amounts_match": false
+  },
+  "structural": {
+    "cap_lines_easyocr": 392,
+    "cap_lines_pdfbox": 168,
+    "blank_lines_easyocr": 4,
+    "blank_lines_pdfbox": 2
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "basic_metrics": {
+    "chars_easyocr": 3467,
+    "chars_pdfbox": 3459,
+    "words_easyocr": 462,
+    "words_pdfbox": 464,
+    "unique_words_easyocr": 162,
+    "unique_words_pdfbox": 160,
+    "lines_easyocr": 170,
+    "lines_pdfbox": 68
+  },
+  "vocabulary_overlap": {
+    "common_words_count": 152,
+    "only_in_easyocr": 10,
+    "only_in_pdfbox": 8,
+    "jaccard_similarity": 0.8941
+  },
+  "content_differences": {
+    "top20_only_in_easyocr": [
+      {
+        "word": "so00",
+        "freq": 3
+      },
+      {
+        "word": "s430700",
+        "freq": 3
+      },
+      {
+        "word": "s454479",
+        "freq": 2
+      },
+      {
+        "word": "s23779",
+        "freq": 2
+      },
+      {
+        "word": "defendantls",
+        "freq": 1
+      },
+      {
+        "word": "judgename",
+        "freq": 1
+      },
+      {
+        "word": "plaintiffls",
+        "freq": 1
+      },
+      {
+        "word": "8454479",
+        "freq": 1
+      },
+      {
+        "word": "participantname",
+        "freq": 1
+      },
+      {
+        "word": "filedate",
+        "freq": 1
+      }
+    ],
+    "top20_only_in_pdfbox": [
+      {
+        "word": "000",
+        "freq": 3
+      },
+      {
+        "word": "454479",
+        "freq": 3
+      },
+      {
+        "word": "430700",
+        "freq": 3
+      },
+      {
+        "word": "name",
+        "freq": 2
+      },
+      {
+        "word": "23779",
+        "freq": 2
+      },
+      {
+        "word": "file",
+        "freq": 1
+      },
+      {
+        "word": "defendants",
+        "freq": 1
+      },
+      {
+        "word": "plaintiffs",
+        "freq": 1
+      }
+    ]
+  },
+  "numeric_artifacts": {
+    "digit_sequences_easyocr": 30,
+    "digit_sequences_pdfbox": 30,
+    "digit_sequences_match": true,
+    "dollar_amounts_easyocr": 1,
+    "dollar_amounts_pdfbox": 12,
+    "dollar_amounts_match": false
+  },
+  "structural": {
+    "cap_lines_easyocr": 144,
+    "cap_lines_pdfbox": 52,
+    "blank_lines_easyocr": 1,
+    "blank_lines_pdfbox": 1
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "basic_metrics": {
+    "chars_easyocr": 3716,
+    "chars_pdfbox": 3718,
+    "words_easyocr": 542,
+    "words_pdfbox": 549,
+    "unique_words_easyocr": 212,
+    "unique_words_pdfbox": 207,
+    "lines_easyocr": 186,
+    "lines_pdfbox": 79
+  },
+  "vocabulary_overlap": {
+    "common_words_count": 192,
+    "only_in_easyocr": 20,
+    "only_in_pdfbox": 15,
+    "jaccard_similarity": 0.8458
+  },
+  "content_differences": {
+    "top20_only_in_easyocr": [
+      {
+        "word": "so00",
+        "freq": 11
+      },
+      {
+        "word": "s000",
+        "freq": 10
+      },
+      {
+        "word": "s1080",
+        "freq": 4
+      },
+      {
+        "word": "s800",
+        "freq": 2
+      },
+      {
+        "word": "s2690",
+        "freq": 2
+      },
+      {
+        "word": "s5000",
+        "freq": 2
+      },
+      {
+        "word": "s2125",
+        "freq": 2
+      },
+      {
+        "word": "s400",
+        "freq": 2
+      },
+      {
+        "word": "qin",
+        "freq": 1
+      },
+      {
+        "word": "so0o",
+        "freq": 1
+      },
+      {
+        "word": "processingstatus",
+        "freq": 1
+      },
+      {
+        "word": "ss",
+        "freq": 1
+      },
+      {
+        "word": "addressles",
+        "freq": 1
+      },
+      {
+        "word": "qffenseseg",
+        "freq": 1
+      },
+      {
+        "word": "issuedate",
+        "freq": 1
+      },
+      {
+        "word": "casedisposition",
+        "freq": 1
+      },
+      {
+        "word": "qffensedisposition",
+        "freq": 1
+      },
+      {
+        "word": "filedate",
+        "freq": 1
+      },
+      {
+        "word": "duedate",
+        "freq": 1
+      },
+      {
+        "word": "dateof",
+        "freq": 1
+      }
+    ],
+    "top20_only_in_pdfbox": [
+      {
+        "word": "000",
+        "freq": 22
+      },
+      {
+        "word": "1080",
+        "freq": 4
+      },
+      {
+        "word": "400",
+        "freq": 2
+      },
+      {
+        "word": "2125",
+        "freq": 2
+      },
+      {
+        "word": "800",
+        "freq": 2
+      },
+      {
+        "word": "2690",
+        "freq": 2
+      },
+      {
+        "word": "5000",
+        "freq": 2
+      },
+      {
+        "word": "file",
+        "freq": 1
+      },
+      {
+        "word": "addresses",
+        "freq": 1
+      },
+      {
+        "word": "seqdescription",
+        "freq": 1
+      },
+      {
+        "word": "otn",
+        "freq": 1
+      },
+      {
+        "word": "§§",
+        "freq": 1
+      },
+      {
+        "word": "issue",
+        "freq": 1
+      },
+      {
+        "word": "processing",
+        "freq": 1
+      },
+      {
+        "word": "§",
+        "freq": 1
+      }
+    ]
+  },
+  "numeric_artifacts": {
+    "digit_sequences_easyocr": 32,
+    "digit_sequences_pdfbox": 32,
+    "digit_sequences_match": true,
+    "dollar_amounts_easyocr": 0,
+    "dollar_amounts_pdfbox": 36,
+    "dollar_amounts_match": false
+  },
+  "structural": {
+    "cap_lines_easyocr": 156,
+    "cap_lines_pdfbox": 63,
+    "blank_lines_easyocr": 1,
+    "blank_lines_pdfbox": 1
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "pdf_file": "CP-02-CR-0004738-2022.pdf",
+  "pdf_md5": "3db32f1c5a5537493d66703a81dfd488",
+  "pdf_bytes": 81201,
+  "num_pages": 7,
+  "num_successful_pages": 7,
+  "num_failed_pages": 0,
+  "dpi": 300,
+  "ocr_engine": "easyocr",
+  "ocr_url": "http://localhost:8866/predict/ocr_system",
+  "total_time_sec": 323.55,
+  "total_words": 2229,
+  "total_chars": 15572,
+  "avg_words_per_page": 318.4,
+  "avg_ocr_time_per_page_sec": 46.0,
+  "pages": [
+    {
+      "page": 1,
+      "render_time_sec": 0.14,
+      "ocr_time_sec": 50.15,
+      "png_bytes": 864950,
+      "words": 321,
+      "chars": 2414
+    },
+    {
+      "page": 2,
+      "render_time_sec": 0.23,
+      "ocr_time_sec": 49.72,
+      "png_bytes": 962838,
+      "words": 427,
+      "chars": 2778
+    },
+    {
+      "page": 3,
+      "render_time_sec": 0.28,
+      "ocr_time_sec": 42.36,
+      "png_bytes": 829295,
+      "words": 288,
+      "chars": 2118
+    },
+    {
+      "page": 4,
+      "render_time_sec": 0.2,
+      "ocr_time_sec": 42.29,
+      "png_bytes": 765208,
+      "words": 264,
+      "chars": 1917
+    },
+    {
+      "page": 5,
+      "render_time_sec": 0.2,
+      "ocr_time_sec": 44.56,
+      "png_bytes": 731158,
+      "words": 278,
+      "chars": 1968
+    },
+    {
+      "page": 6,
+      "render_time_sec": 0.25,
+      "ocr_time_sec": 53.7,
+      "png_bytes": 999430,
+      "words": 450,
+      "chars": 2988
+    },
+    {
+      "page": 7,
+      "render_time_sec": 0.18,
+      "ocr_time_sec": 39.25,
+      "png_bytes": 527174,
+      "words": 201,
+      "chars": 1389
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "pdf_file": "MJ-05206-CV-0000406-2024.pdf",
+  "pdf_md5": "fc9cbf924b9e386b4ae89a48db6699e5",
+  "pdf_bytes": 62514,
+  "num_pages": 1,
+  "num_successful_pages": 1,
+  "num_failed_pages": 0,
+  "dpi": 300,
+  "ocr_engine": "easyocr",
+  "ocr_url": "http://localhost:8866/predict/ocr_system",
+  "total_time_sec": 40.61,
+  "total_words": 197,
+  "total_chars": 1252,
+  "avg_words_per_page": 197.0,
+  "avg_ocr_time_per_page_sec": 40.44,
+  "pages": [
+    {
+      "page": 1,
+      "render_time_sec": 0.16,
+      "ocr_time_sec": 40.44,
+      "png_bytes": 342090,
+      "words": 197,
+      "chars": 1252
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "basic_metrics": {
+    "chars_easyocr": 15690,
+    "chars_pdfbox": 15728,
+    "words_easyocr": 2257,
+    "words_pdfbox": 2300,
+    "unique_words_easyocr": 538,
+    "unique_words_pdfbox": 506,
+    "lines_easyocr": 849,
+    "lines_pdfbox": 329
+  },
+  "vocabulary_overlap": {
+    "common_words_count": 440,
+    "only_in_easyocr": 98,
+    "only_in_pdfbox": 66,
+    "jaccard_similarity": 0.7285
+  },
+  "content_differences": {
+    "top20_only_in_easyocr": [
+      {
+        "word": "s000",
+        "freq": 50
+      },
+      {
+        "word": "so00",
+        "freq": 48
+      },
+      {
+        "word": "ss",
+        "freq": 8
+      },
+      {
+        "word": "so0o",
+        "freq": 6
+      },
+      {
+        "word": "s2175",
+        "freq": 4
+      },
+      {
+        "word": "s500",
+        "freq": 4
+      },
+      {
+        "word": "s612",
+        "freq": 4
+      },
+      {
+        "word": "s2500",
+        "freq": 4
+      },
+      {
+        "word": "s67500",
+        "freq": 4
+      },
+      {
+        "word": "s114850",
+        "freq": 3
+      },
+      {
+        "word": "s20000",
+        "freq": 3
+      },
+      {
+        "word": "s10000",
+        "freq": 3
+      },
+      {
+        "word": "s1135",
+        "freq": 2
+      },
+      {
+        "word": "s18000",
+        "freq": 2
+      },
+      {
+        "word": "statusdate",
+        "freq": 2
+      },
+      {
+        "word": "s550",
+        "freq": 2
+      },
+      {
+        "word": "s250",
+        "freq": 2
+      },
+      {
+        "word": "s3500",
+        "freq": 2
+      },
+      {
+        "word": "s2000",
+        "freq": 2
+      },
+      {
+        "word": "s668",
+        "freq": 2
+      }
+    ],
+    "top20_only_in_pdfbox": [
+      {
+        "word": "000",
+        "freq": 105
+      },
+      {
+        "word": "§§",
+        "freq": 8
+      },
+      {
+        "word": "§",
+        "freq": 8
+      },
+      {
+        "word": "67500",
+        "freq": 4
+      },
+      {
+        "word": "2500",
+        "freq": 4
+      },
+      {
+        "word": "2175",
+        "freq": 4
+      },
+      {
+        "word": "612",
+        "freq": 4
+      },
+      {
+        "word": "500",
+        "freq": 4
+      },
+      {
+        "word": "numbers",
+        "freq": 3
+      },
+      {
+        "word": "20000",
+        "freq": 3
+      },
+      {
+        "word": "18000",
+        "freq": 2
+      },
+      {
+        "word": "330",
+        "freq": 2
+      },
+      {
+        "word": "250",
+        "freq": 2
+      },
+      {
+        "word": "2000",
+        "freq": 2
+      },
+      {
+        "word": "220",
+        "freq": 2
+      },
+      {
+        "word": "offense",
+        "freq": 2
+      },
+      {
+        "word": "550",
+        "freq": 2
+      },
+      {
+        "word": "668",
+        "freq": 2
+      },
+      {
+        "word": "400",
+        "freq": 2
+      },
+      {
+        "word": "1325",
+        "freq": 2
+      }
+    ]
+  },
+  "numeric_artifacts": {
+    "digit_sequences_easyocr": 131,
+    "digit_sequences_pdfbox": 131,
+    "digit_sequences_match": true,
+    "dollar_amounts_easyocr": 2,
+    "dollar_amounts_pdfbox": 199,
+    "dollar_amounts_match": false
+  },
+  "structural": {
+    "cap_lines_easyocr": 693,
+    "cap_lines_pdfbox": 251,
+    "blank_lines_easyocr": 6,
+    "blank_lines_pdfbox": 1
+  }
+}

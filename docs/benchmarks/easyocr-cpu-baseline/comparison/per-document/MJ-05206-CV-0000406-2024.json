@@ -1,0 +1,198 @@
+{
+  "basic_metrics": {
+    "chars_easyocr": 1268,
+    "chars_pdfbox": 3819,
+    "words_easyocr": 201,
+    "words_pdfbox": 524,
+    "unique_words_easyocr": 122,
+    "unique_words_pdfbox": 179,
+    "lines_easyocr": 141,
+    "lines_pdfbox": 79
+  },
+  "vocabulary_overlap": {
+    "common_words_count": 59,
+    "only_in_easyocr": 63,
+    "only_in_pdfbox": 120,
+    "jaccard_similarity": 0.2438
+  },
+  "content_differences": {
+    "top20_only_in_easyocr": [
+      {
+        "word": "offense",
+        "freq": 4
+      },
+      {
+        "word": "report",
+        "freq": 2
+      },
+      {
+        "word": "public",
+        "freq": 2
+      },
+      {
+        "word": "18",
+        "freq": 2
+      },
+      {
+        "word": "history",
+        "freq": 2
+      },
+      {
+        "word": "criminal",
+        "freq": 2
+      },
+      {
+        "word": "a",
+        "freq": 2
+      },
+      {
+        "word": "this",
+        "freq": 2
+      },
+      {
+        "word": "pacs",
+        "freq": 2
+      },
+      {
+        "word": "section",
+        "freq": 2
+      },
+      {
+        "word": "only",
+        "freq": 2
+      },
+      {
+        "word": "used",
+        "freq": 1
+      },
+      {
+        "word": "1210",
+        "freq": 1
+      },
+      {
+        "word": "background",
+        "freq": 1
+      },
+      {
+        "word": "please",
+        "freq": 1
+      },
+      {
+        "word": "which",
+        "freq": 1
+      },
+      {
+        "word": "such",
+        "freq": 1
+      },
+      {
+        "word": "must",
+        "freq": 1
+      },
+      {
+        "word": "charged",
+        "freq": 1
+      },
+      {
+        "word": "who",
+        "freq": 1
+      }
+    ],
+    "top20_only_in_pdfbox": [
+      {
+        "word": "johnson",
+        "freq": 12
+      },
+      {
+        "word": "brown",
+        "freq": 12
+      },
+      {
+        "word": "judgment",
+        "freq": 10
+      },
+      {
+        "word": "funding",
+        "freq": 9
+      },
+      {
+        "word": "llc",
+        "freq": 9
+      },
+      {
+        "word": "lvnv",
+        "freq": 9
+      },
+      {
+        "word": "defendant",
+        "freq": 8
+      },
+      {
+        "word": "judge",
+        "freq": 7
+      },
+      {
+        "word": "filed",
+        "freq": 6
+      },
+      {
+        "word": "entry",
+        "freq": 6
+      },
+      {
+        "word": "plaintiff",
+        "freq": 6
+      },
+      {
+        "word": "06282024",
+        "freq": 5
+      },
+      {
+        "word": "date",
+        "freq": 5
+      },
+      {
+        "word": "2",
+        "freq": 5
+      },
+      {
+        "word": "amount",
+        "freq": 5
+      },
+      {
+        "word": "10102024",
+        "freq": 5
+      },
+      {
+        "word": "appearance",
+        "freq": 4
+      },
+      {
+        "word": "am",
+        "freq": 4
+      },
+      {
+        "word": "000",
+        "freq": 4
+      },
+      {
+        "word": "sheets",
+        "freq": 4
+      }
+    ]
+  },
+  "numeric_artifacts": {
+    "digit_sequences_easyocr": 4,
+    "digit_sequences_pdfbox": 33,
+    "digit_sequences_match": false,
+    "dollar_amounts_easyocr": 0,
+    "dollar_amounts_pdfbox": 12,
+    "dollar_amounts_match": false
+  },
+  "structural": {
+    "cap_lines_easyocr": 32,
+    "cap_lines_pdfbox": 62,
+    "blank_lines_easyocr": 0,
+    "blank_lines_pdfbox": 1
+  }
+}

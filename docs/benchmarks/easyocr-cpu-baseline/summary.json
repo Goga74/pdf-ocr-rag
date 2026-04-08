@@ -1,0 +1,247 @@
+{
+  "ocr_engine": "easyocr",
+  "ocr_url": "http://localhost:8866/predict/ocr_system",
+  "dpi": 300,
+  "overall_time_sec": 755.1,
+  "total_pdfs_attempted": 5,
+  "total_pdfs_succeeded": 5,
+  "total_pdfs_failed": 0,
+  "total_pdfs_skipped_resume": 0,
+  "aggregate": {
+    "total_pages": 17,
+    "total_successful_pages": 17,
+    "total_words": 4882,
+    "total_chars": 34015,
+    "avg_words_per_page": 287.2,
+    "avg_sec_per_page": 44.21
+  },
+  "documents": [
+    {
+      "pdf_file": "CP-02-CR-0004738-2022.pdf",
+      "pdf_md5": "3db32f1c5a5537493d66703a81dfd488",
+      "pdf_bytes": 81201,
+      "num_pages": 7,
+      "num_successful_pages": 7,
+      "num_failed_pages": 0,
+      "dpi": 300,
+      "ocr_engine": "easyocr",
+      "ocr_url": "http://localhost:8866/predict/ocr_system",
+      "total_time_sec": 323.55,
+      "total_words": 2229,
+      "total_chars": 15572,
+      "avg_words_per_page": 318.4,
+      "avg_ocr_time_per_page_sec": 46.0,
+      "pages": [
+        {
+          "page": 1,
+          "render_time_sec": 0.14,
+          "ocr_time_sec": 50.15,
+          "png_bytes": 864950,
+          "words": 321,
+          "chars": 2414
+        },
+        {
+          "page": 2,
+          "render_time_sec": 0.23,
+          "ocr_time_sec": 49.72,
+          "png_bytes": 962838,
+          "words": 427,
+          "chars": 2778
+        },
+        {
+          "page": 3,
+          "render_time_sec": 0.28,
+          "ocr_time_sec": 42.36,
+          "png_bytes": 829295,
+          "words": 288,
+          "chars": 2118
+        },
+        {
+          "page": 4,
+          "render_time_sec": 0.2,
+          "ocr_time_sec": 42.29,
+          "png_bytes": 765208,
+          "words": 264,
+          "chars": 1917
+        },
+        {
+          "page": 5,
+          "render_time_sec": 0.2,
+          "ocr_time_sec": 44.56,
+          "png_bytes": 731158,
+          "words": 278,
+          "chars": 1968
+        },
+        {
+          "page": 6,
+          "render_time_sec": 0.25,
+          "ocr_time_sec": 53.7,
+          "png_bytes": 999430,
+          "words": 450,
+          "chars": 2988
+        },
+        {
+          "page": 7,
+          "render_time_sec": 0.18,
+          "ocr_time_sec": 39.25,
+          "png_bytes": 527174,
+          "words": 201,
+          "chars": 1389
+        }
+      ]
+    },
+    {
+      "pdf_file": "CP-02-CR-0011049-1989.pdf",
+      "pdf_md5": "fea198d09a8dfa951aab97e2ceda4501",
+      "pdf_bytes": 73679,
+      "num_pages": 5,
+      "num_successful_pages": 5,
+      "num_failed_pages": 0,
+      "dpi": 300,
+      "ocr_engine": "easyocr",
+      "ocr_url": "http://localhost:8866/predict/ocr_system",
+      "total_time_sec": 219.26,
+      "total_words": 1468,
+      "total_chars": 10074,
+      "avg_words_per_page": 293.6,
+      "avg_ocr_time_per_page_sec": 43.65,
+      "pages": [
+        {
+          "page": 1,
+          "render_time_sec": 0.22,
+          "ocr_time_sec": 46.8,
+          "png_bytes": 898353,
+          "words": 349,
+          "chars": 2522
+        },
+        {
+          "page": 2,
+          "render_time_sec": 0.19,
+          "ocr_time_sec": 44.36,
+          "png_bytes": 894924,
+          "words": 330,
+          "chars": 2352
+        },
+        {
+          "page": 3,
+          "render_time_sec": 0.19,
+          "ocr_time_sec": 41.39,
+          "png_bytes": 714176,
+          "words": 267,
+          "chars": 1757
+        },
+        {
+          "page": 4,
+          "render_time_sec": 0.19,
+          "ocr_time_sec": 41.82,
+          "png_bytes": 649816,
+          "words": 245,
+          "chars": 1608
+        },
+        {
+          "page": 5,
+          "render_time_sec": 0.19,
+          "ocr_time_sec": 43.88,
+          "png_bytes": 652091,
+          "words": 277,
+          "chars": 1835
+        }
+      ]
+    },
+    {
+      "pdf_file": "MJ-05003-TR-0008552-2024.pdf",
+      "pdf_md5": "4bd230b79653465a73a8640f3d295efb",
+      "pdf_bytes": 71348,
+      "num_pages": 2,
+      "num_successful_pages": 2,
+      "num_failed_pages": 0,
+      "dpi": 300,
+      "ocr_engine": "easyocr",
+      "ocr_url": "http://localhost:8866/predict/ocr_system",
+      "total_time_sec": 88.14,
+      "total_words": 534,
+      "total_chars": 3683,
+      "avg_words_per_page": 267.0,
+      "avg_ocr_time_per_page_sec": 43.86,
+      "pages": [
+        {
+          "page": 1,
+          "render_time_sec": 0.21,
+          "ocr_time_sec": 46.76,
+          "png_bytes": 715344,
+          "words": 299,
+          "chars": 2175
+        },
+        {
+          "page": 2,
+          "render_time_sec": 0.17,
+          "ocr_time_sec": 40.97,
+          "png_bytes": 449538,
+          "words": 235,
+          "chars": 1508
+        }
+      ]
+    },
+    {
+      "pdf_file": "MJ-05206-CV-0000406-2024.pdf",
+      "pdf_md5": "fc9cbf924b9e386b4ae89a48db6699e5",
+      "pdf_bytes": 62514,
+      "num_pages": 1,
+      "num_successful_pages": 1,
+      "num_failed_pages": 0,
+      "dpi": 300,
+      "ocr_engine": "easyocr",
+      "ocr_url": "http://localhost:8866/predict/ocr_system",
+      "total_time_sec": 40.61,
+      "total_words": 197,
+      "total_chars": 1252,
+      "avg_words_per_page": 197.0,
+      "avg_ocr_time_per_page_sec": 40.44,
+      "pages": [
+        {
+          "page": 1,
+          "render_time_sec": 0.16,
+          "ocr_time_sec": 40.44,
+          "png_bytes": 342090,
+          "words": 197,
+          "chars": 1252
+        }
+      ]
+    },
+    {
+      "pdf_file": "MJ-05240-LT-0000065-2025.pdf",
+      "pdf_md5": "12b1ff488cdc0d7a0eabd6ef9ee6be69",
+      "pdf_bytes": 69113,
+      "num_pages": 2,
+      "num_successful_pages": 2,
+      "num_failed_pages": 0,
+      "dpi": 300,
+      "ocr_engine": "easyocr",
+      "ocr_url": "http://localhost:8866/predict/ocr_system",
+      "total_time_sec": 83.52,
+      "total_words": 454,
+      "total_chars": 3434,
+      "avg_words_per_page": 227.0,
+      "avg_ocr_time_per_page_sec": 41.58,
+      "pages": [
+        {
+          "page": 1,
+          "render_time_sec": 0.2,
+          "ocr_time_sec": 44.69,
+          "png_bytes": 643590,
+          "words": 271,
+          "chars": 2069
+        },
+        {
+          "page": 2,
+          "render_time_sec": 0.16,
+          "ocr_time_sec": 38.46,
+          "png_bytes": 403667,
+          "words": 183,
+          "chars": 1365
+        }
+      ]
+    }
+  ],
+  "failed": []
+}
