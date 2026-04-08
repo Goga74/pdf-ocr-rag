@@ -18,7 +18,7 @@ PDF → PDFBox (PDF to Image) → PaddleOCR-VL → Text Extraction
 
 ## Технологии
 
-- **Java 8**
+- **Java 17+**
 - **Spring Boot 2.7.18**
 - **PaddleOCR-VL** - для OCR распознавания
 - **Ollama** - локальный LLM для embeddings и генерации ответов

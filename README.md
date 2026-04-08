@@ -93,7 +93,7 @@ This system is an intelligent document processing application that extracts text
 ## Technology Stack
 
 ### Backend
-- **Java 21** (OpenJDK)
+- **Java 17+** (OpenJDK)
 - **Spring Boot 2.7.18**
 - **Maven** for dependency management
 - **H2 Database** (embedded, in-memory)
@@ -128,7 +128,7 @@ This system is an intelligent document processing application that extracts text
 
 ### Software
 - **Windows 10/11**
-- **Java 21 (OpenJDK)**
+- **Java 17+ (OpenJDK)**
 - **Python 3.12**
 - **Ollama for Windows**
 - **Docker Desktop** (optional, not required for current setup)
@@ -139,9 +139,9 @@ This system is an intelligent document processing application that extracts text
 
 ### 1. Install Prerequisites
 
-**Java 21 (OpenJDK):**
+**Java 17+ (OpenJDK):**
 ```powershell
-# Download from: https://adoptium.net/temurin/releases/?version=21
+# Download from: https://adoptium.net/temurin/releases/?version=17
 # Install with options:
 # ✅ Set JAVA_HOME variable
 # ✅ Add to PATH
@@ -203,10 +203,10 @@ upload:
 
 ### 5. Configure IntelliJ IDEA
 
-**Set Java 21:**
+**Set Java 17:**
 - File → Project Structure (Ctrl+Alt+Shift+S)
-- Project → Project SDK: Java 21
-- Project language level: 21
+- Project → Project SDK: Java 17
+- Project language level: 17
 - Apply → OK
 
 **Set VM Options:**

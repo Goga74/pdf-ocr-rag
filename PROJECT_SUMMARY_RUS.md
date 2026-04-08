@@ -5,7 +5,7 @@
 Полнофункциональная система распознавания PDF документов с использованием:
 - **PaddleOCR-VL** - для высококачественного OCR распознавания
 - **Ollama** - локальный LLM для embeddings и RAG
-- **Java 8 + Spring Boot 2.7.18** - backend
+- **Java 17 + Spring Boot 2.7.18** - backend
 - **In-Memory Vector Store** - для хранения эмбеддингов (с возможностью миграции на ChromaDB)
 
 ## Структура проекта
@@ -26,7 +26,8 @@ pdf-ocr-rag/
 │   │   └── DocumentChunkRepository.java   # JPA Repository
 │   └── service/
 │       ├── DocumentService.java           # Main RAG service
-│       ├── PaddleOcrService.java          # PaddleOCR client
+│       ├── OcrEngine.java                 # OCR engine interface
+│       ├── EasyOcrEngine.java             # EasyOCR implementation
 │       ├── OllamaService.java             # Ollama client
 │       ├── PdfProcessingService.java      # PDF → Image → OCR
 │       ├── TextChunkingService.java       # Text chunking & embeddings
@@ -140,7 +141,7 @@ pdf-ocr-rag/
 ## Технологический стек
 
 ### Backend
-- Java 8
+- Java 17
 - Spring Boot 2.7.18
 - Spring Data JPA
 - H2 Database (dev) / PostgreSQL (prod)
